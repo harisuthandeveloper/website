@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arasan Interiors – Dindigul</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f0e4;--surface:#fffaf0;--ink:#1c2321;--muted:#58625f;--teal:#0f3d3e;--brass:#b9811f;--err:#b3261e;--line:#e1d6bf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14201f;--surface:#1b2b2a;--ink:#f1eadb;--muted:#b4bdb9;--teal:#0b2b2c;--brass:#e0a64a;--err:#ff8a80;--line:#2f4442}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+section{padding:72px 6vw;max-width:1100px;margin:auto}
+.navbar{position:sticky;top:0;z-index:10;background:var(--teal);display:flex;align-items:center;justify-content:space-between;padding:12px 6vw}
+.logo{font-family:Fraunces,serif;font-weight:700;color:#f6f0e4;font-size:1.2rem;text-decoration:none}
+.links{display:flex;gap:6px}.links a{color:#e9e2d0;text-decoration:none;padding:8px 14px;border-radius:6px}
+.links a:hover,.links a.active{background:rgba(255,255,255,.14);color:#fff}
+#menuBtn{display:none;background:none;border:1px solid #e9e2d0;color:#fff;border-radius:6px;padding:6px 12px;font-size:1.1rem}
+.hero{background:var(--teal);color:#f6f0e4;max-width:none;padding:96px 6vw}
+.hero>div{max-width:1100px;margin:auto}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:15ch}
+.hero p{max-width:48ch;color:#d7d1c0;font-size:1.1rem}
+.btn{display:inline-block;background:var(--brass);color:#1c1405;font-weight:600;border:0;border-radius:6px;padding:12px 24px;text-decoration:none;cursor:pointer;font:inherit;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:6px;padding:22px}
+.card p{color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.tile{aspect-ratio:4/3;border-radius:6px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:600}
+.t1{background:linear-gradient(135deg,#0f3d3e,#2f7a6f)}.t2{background:linear-gradient(135deg,#b9811f,#e0b66a);color:#1c1405}.t3{background:linear-gradient(135deg,#5a3a29,#a8704a)}.t4{background:linear-gradient(135deg,#2c3e50,#7c93a8)}.t5{background:linear-gradient(135deg,#7a2e3b,#c26a77)}.t6{background:linear-gradient(135deg,#3b5a2a,#8fb36a)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:14px}label{font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+input:focus,textarea:focus,.btn:focus-visible,a:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.invalid{border-color:var(--err)}.err{color:var(--err);font-weight:400;font-size:.9rem;min-height:1.1em}
+.ok{color:#2e7d32;font-weight:600}
+footer{background:var(--teal);color:#d7d1c0;text-align:center;padding:24px}
+@media (max-width:700px){
+#menuBtn{display:block}
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--teal);flex-direction:column;padding:8px 6vw 16px}
+.links.open{display:flex}
+.contact{grid-template-columns:1fr}section{padding:52px 6vw}.hero{padding:64px 6vw}}
+</style>
+</head>
+<body>
+<nav class="navbar" id="top">
+ <a class="logo" href="#home">Arasan Interiors</a>
+ <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+ <div class="links" id="links">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<section class="hero" id="home"><div>
+ <h1>Interiors built for the way Dindigul lives</h1>
+ <p>Modular kitchens, wardrobes and living spaces, designed, made and fitted by one local team.</p>
+ <a class="btn" href="#contact">Get a free quote</a>
+</div></section>
+
+<section id="about">
+ <h2>About us</h2>
+ <p style="max-width:62ch">Arasan Interiors is a family-run studio in Dindigul. We visit your home, measure every wall, and give you a fixed quote before work begins. Most projects are handed over in 30 days.</p>
+</section>
+
+<section id="services">
+ <h2>Our services</h2>
+ <div class="cards">
+  <div class="card"><h3>Modular kitchen</h3><p>Water-resistant cabinets with soft-close fittings.</p></div>
+  <div class="card"><h3>Wardrobes</h3><p>Sliding or hinged, sized to your bedroom.</p></div>
+  <div class="card"><h3>False ceiling</h3><p>Gypsum ceilings with concealed lighting.</p></div>
+  <div class="card"><h3>Living room</h3><p>TV units, shelves and wall panelling.</p></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <h2>Recent work</h2>
+ <div class="gallery">
+  <div class="tile t1">Kitchen, Spencer Compound</div><div class="tile t2">Wardrobe, Nagal Nagar</div><div class="tile t3">TV unit, Palani Road</div>
+  <div class="tile t4">Ceiling, Thadikombu</div><div class="tile t5">Pooja room, RM Colony</div><div class="tile t6">Study, Batlagundu</div>
+ </div>
+</section>
+
+<section id="contact">
+ <h2 style="grid-column:1/-1;margin-bottom:0">Contact us</h2>
+ <div class="contact">
+  <div>
+   <p>8/A, S.S. Towers, 5th Cross Spencer’s Compound, Dindigul – 624001</p>
+   <p>+91 98765 43210<br>hello@arasaninteriors.example</p>
+   <p>Mon–Sat, 9:30 am to 6:30 pm</p>
+  </div>
+  <form id="form" novalidate>
+   <label>Name<input id="name" type="text" autocomplete="name"><span class="err" id="e-name"></span></label>
+   <label>Email<input id="email" type="text" inputmode="email" autocomplete="email"><span class="err" id="e-email"></span></label>
+   <label>Message<textarea id="msg" rows="4"></textarea><span class="err" id="e-msg"></span></label>
+   <button class="btn" type="submit">Send message</button>
+   <div id="status" class="ok" role="status"></div>
+  </form>
+ </div>
+</section>
+
+<footer>© 2026 Arasan Interiors, Dindigul. Built as an internship project.</footer>
+
+<script>
+const links=document.getElementById('links'),btn=document.getElementById('menuBtn');
+btn.addEventListener('click',()=>{const o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+links.addEventListener('click',()=>links.classList.remove('open'));
+const secs=[...document.querySelectorAll('section[id]')],navA=[...links.querySelectorAll('a')];
+function spy(){let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});navA.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur))}
+addEventListener('scroll',spy);spy();
+const f=document.getElementById('form'),st=document.getElementById('status');
+function check(id,eid,bad,text){const el=document.getElementById(id),er=document.getElementById(eid);const b=bad(el.value.trim());el.classList.toggle('invalid',b);er.textContent=b?text:'';return !b}
+f.addEventListener('submit',e=>{e.preventDefault();st.textContent='';
+ const a=check('name','e-name',v=>!v,'Enter your name.');
+ const b=check('email','e-email',v=>!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),'Enter a valid email, like name@example.com.');
+ const c=check('msg','e-msg',v=>v.length<10,'Write at least 10 characters.');
+ if(a&&b&&c){st.textContent='Thanks! We will call you within one working day.';f.reset()}});
+</script>
+</body>
+</html>
